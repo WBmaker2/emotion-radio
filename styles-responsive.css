@@ -1,0 +1,86 @@
+@media (max-width: 840px) {
+  .workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    width: min(100% - 20px, 1180px);
+    padding-top: 12px;
+  }
+
+  .app-header,
+  .panel-padding,
+  .board-panel,
+  .teacher-panel {
+    padding: 20px;
+  }
+
+  .app-header,
+  .section-header,
+  .teacher-header,
+  .board-header,
+  .modal-header,
+  .status-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .brand-lockup {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .radio-emoji {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    font-size: 2.4rem;
+  }
+
+  .brand-title {
+    font-size: 2rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .header-actions > * {
+    flex: 1;
+  }
+
+  .emotion-grid,
+  .option-grid,
+  .record-controls,
+  .form-grid,
+  .teacher-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .field-wide {
+    grid-column: auto;
+  }
+
+  .poem-card,
+  .recording-panel {
+    padding: 18px;
+  }
+
+  .story-card-header {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
